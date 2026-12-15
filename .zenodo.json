@@ -1,0 +1,30 @@
+{
+  "title": "usable-water-santa: sediment-constrained usable water supply in the Santa River (Peru)",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Jesús Aranda, Diego Roy",
+      "affiliation": "Universidad Nacional Agraria La Molina",
+      "orcid": "0000-0002-3333-5435"
+    },
+    {
+      "name": "Mejía Marcacuzco, Jesús Abel",
+      "affiliation": "Universidad Nacional Agraria La Molina"
+    }
+  ],
+  "keywords": [
+    "usable water",
+    "suspended sediment",
+    "El Niño",
+    "glacier retreat",
+    "hydropower intakes",
+    "Santa River",
+    "Andes",
+    "observed discharge",
+    "Sobol sensitivity"
+  ],
+  "description": "Code and data for the article 'Available is not usable: sediment-constrained water supply under El Niño extremes and glacier retreat in a mined Andean basin'. Sediment-constrained usable-supply index (phi), daily discharge-sediment hindcast 1998-2025 driven by observed discharge at Condorcerro (with a reanalysis-based alternative), compound El Niño, deglaciation and sediment-supply scenarios, Sobol attribution and fill-and-draw pond retention in the Santa River, Peru.",
+  "publication_date": "2026-12-14"
+}
