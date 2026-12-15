@@ -1,0 +1,24 @@
+parameter,value,unit,station_or_site,source,note
+rating_SSL_a,0.0118,t/d per (m3/s)^b,La Balsa,"Morera (2014) PhD thesis UNALM, Table 10",R2=0.87; daily SSC 1975-2007 (n=8182; Morera et al. 2017 Table 1)
+rating_SSL_b,2.73,-,La Balsa,"Morera (2014), Table 10",
+rating_SSL_a,0.0064,t/d per (m3/s)^b,Condorcerro,"Morera (2014), Table 10",R2=0.86; CHAVIMOCHIC twice-daily sampling 2000-2012
+rating_SSL_b,2.80,-,Condorcerro,"Morera (2014), Table 10",
+rating_SSL_a,0.0033,t/d per (m3/s)^b,Santa station,"Morera (2014), Table 10",R2=0.78
+rating_SSL_b,2.80,-,Santa station,"Morera (2014), Table 10",
+Qmean,89.3,m3/s,La Balsa,"Morera et al. (2017), Table 2",area 4933 km2
+SSY_historic,1181,t/km2/yr,La Balsa,"Morera et al. (2017), Table 2",all years incl. EENE
+SSY_noEENE,846,t/km2/yr,La Balsa,"Morera et al. (2017), Table 2",excl. hy 1982-83 and 1997-98
+runoff_1997_98,39.1,l/km2/s,La Balsa,"Morera et al. (2017), Table 2",vs 17.8 mean without EENE
+Qmean,105,m3/s,Santa station,"Morera et al. (2013), Table 3",area 6815 km2; SSY 779+-162 (2002-2010)
+Qmean,133,m3/s,Condorcerro,"Morera et al. (2013), Table 3",area 10000 km2; SSY 1517 (2000-2010)
+SSC_max_obs,22.2336,g/L,Condorcerro,"Morera (2014), Table 7",2000-2012; mean 1.1395 g/L
+SSC_max_obs,17.4097,g/L,Santa station,"Morera (2014), Table 7",mean 0.5626 g/L
+EENE_multiplier,3-60,x annual SSY of normal years,Pacific slope,"Morera et al. (2017), Table 2",1982-83 and 1997-98
+PSD_sand,46.5,% (as reported),Santa station,"Morera (2014), Sect. 5.3.1",sums to 114.3% with silt and clay; normalised in model
+PSD_silt,38.9,% (as reported),Santa station,"Morera (2014), Sect. 5.3.1",
+PSD_clay,28.9,% (as reported),Santa station,"Morera (2014), Sect. 5.3.1",
+closure_threshold,2.5,g/L,Cheves HPP (Huaura),IHA sediment case study,forebay operating limit
+closure_threshold,3-10,g/L,Cahua HPP (Pativilca),IHA sediment case study,design 3; operational 10; downtime 15-30 d/yr
+closure_threshold,15,g/L,Fieschertal HPP (Switzerland),"ETH Zurich (2022), Boes group",coated Pelton; unprofitable above
+desander_trap,7.38,% of SSC,Cañón del Pato,"Ramos Orellana (2019), UNMSM thesis",at 80 m3/s
+dry_season_Q_decline,30,%,La Balsa,"Baraer et al. (2012)",after glacier loss

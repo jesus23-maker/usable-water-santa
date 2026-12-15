@@ -1,0 +1,21 @@
+{
+ "areas_dem_km2": {
+  "La Balsa (Ca\u00f1\u00f3n del Pato intake)": 4749.2892,
+  "Santa station": 6825.6999,
+  "Condorcerro (Chavimochic\u2013Chinecas intakes)": 9977.6772
+ },
+ "points": {
+  "La Balsa (Ca\u00f1\u00f3n del Pato intake)": [
+   -77.85166666666666,
+   -8.810833333333333
+  ],
+  "Santa station": [
+   -78.15916666666666,
+   -8.690833333333334
+  ],
+  "Condorcerro (Chavimochic\u2013Chinecas intakes)": [
+   -78.33416666666666,
+   -8.668333333333333
+  ]
+ }
+}
