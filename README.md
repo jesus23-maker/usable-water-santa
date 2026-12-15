@@ -21,7 +21,7 @@ Jesús Aranda, D.R., Mejía Marcacuzco, J.A. *Available is not usable: sediment-
 
 The environment variable `QSOURCE` selects the discharge series:
 
-- `obs` (default, reconstruction R1): observed daily discharge at Condorcerro (ANA-SNIRH station 211402, operated by the Proyecto Especial Chavimochic), transferred to La Balsa and Santa with monthly ratios of long-term mean discharge; the 483 missing days (4.7%) are filled with the corrected reanalysis. Results in `res/` and `fig/`.
+- `obs` (default, reconstruction R1): observed daily discharge at Condorcerro (ANA-SNIRH station 211402, operated by the Proyecto Especial Chavimochic), transferred to La Balsa and Santa with monthly ratios of long-term mean discharge; the 483 missing days (4.7%) are filled with the corrected reanalysis. Results in `res/` and `fig/`; the daily series used is written to `res/Q_daily_reconstructed.csv`.
 - `rea` (reconstruction R2): GloFAS v4 reanalysis corrected by monthly scaling and variance restoration. Results in `res_reanalysis/` and `fig_reanalysis/`.
 
 Figure numbers in file names follow the first draft; in the manuscript, the workflow is Fig. 2 and the other figures shift by one.

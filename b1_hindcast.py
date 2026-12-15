@@ -135,7 +135,7 @@ if __name__ == '__main__':
                                  eia_mean=[eia[(m, 'medio')] for m in mes] + [eia[('mayo-diciembre', 'medio')]] * 8,
                                  eia_max=[eia[(m, 'maximo')] for m in mes] + [eia[('mayo-diciembre', 'maximo')]] * 8)
     json.dump(res, open(R + 'res_b1_hindcast.json', 'w'), indent=1)
-    pd.DataFrame({'date': G.index, 'hy': hy, **{f'Q_{s}': Q[s] for s in ST}}).to_csv(R + 'Q_bias_corrected_daily.csv', index=False)
+    pd.DataFrame({'date': G.index, 'hy': hy, **{f'Q_{s}': Q[s] for s in ST}}).to_csv(R + 'Q_daily_reconstructed.csv', index=False)
     for s in ST: print(s, {k: res[s][k] for k in ('SSY_all', 'SSY_noEENE', 'load_1998_Mt', 'ratio_1998', 'SSCmax_2000_2012')})
     print('gamma',GAMMA,GAMMA_M, QCHK); print('Q ratio 1998', res['Q_ratio_1998_LB']); print(json.dumps({s: {k: v for k, v in val[s].items() if k in ('r', 'pbias', 'coverage90', 'nse')} for s in val}))
     print('clim', np.round(res['climatology_LB']['sim_mean'], 2), np.round(res['climatology_LB']['sim_max6'], 1))
